@@ -25,7 +25,7 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Gears.Data.Core\Gears.Data.Core.csproj" />
+    <ProjectReference Include="..\..\Core\Gears.Data.Core.csproj" />
   </ItemGroup>
   <ItemGroup>
     <None Include="LICENSE" Pack="true" PackagePath="\" />
