@@ -1,6 +1,6 @@
 # Gears.Data.DuckDb
 
-Embedded DuckDB provider for Gears.Data, built on the MIT-licensed
+Embedded DuckDB provider for Gears.Framework, built on the MIT-licensed
 `DuckDB.EFCoreProvider` 1.35.0 and `Skuirrels.DuckDB.NET.Data.Full` 1.5.7.
 
 ## Configure
@@ -40,7 +40,7 @@ passes every other key to DuckDB as a configuration option.
   `DuckDbDataSourceFactory` holds one open from the first call until the service provider is
   disposed. Useful for tests and temporary analytics.
 - **Plain `:memory:`** fails settings validation: every connection gets its own empty database,
-  and Gears.Data opens one per call, so nothing would survive from one call to the next.
+  and Gears.Framework opens one per call, so nothing would survive from one call to the next.
 - **Read-only**: add `access_mode=READ_ONLY`. Writes then fail in DuckDB, and the builder refuses
   every operation that drops something.
 
